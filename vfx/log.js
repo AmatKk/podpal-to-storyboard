@@ -8,6 +8,17 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit"},
 ];
 window.VFX_LOG = [
+  {step: "Krok 5 · Stills v11", when: "30. 11. 2026",
+   title: "Bočné cesty bez ostrej hrany + vietor v tráve a stromoch",
+   html: `<p>Podľa Maťovej poznámky (hrana pri bočných cestách je moc ostrá):</p>
+<ul><li><b>CG odbočky</b> mali biele krajné čiary a svetlý ostrý asfalt, takže vyzerali ako biele dosky. Teraz sú bez čiar, s tmavším hladkým asfaltom a rozdrobeným okrajom. Popri nich je štrková krajnica a trsy trávy ako pri hlavnej ceste.</li>
+<li><b>Ústie odbočky:</b> plate asfalt odbočky plynule prechádza 3 m do CG asfaltu. CG asfalt sa v kompozite zlaďuje s farbou a kontrastom plate asfaltu.</li>
+<li><b>Okraj plate:</b> namiesto rovného rezu je nepravidelný, rozdrobený okraj. Šum je ukotvený na zemi (pixely premietnuté cez kameru na cestu), takže sa pri pohybe neplazí.</li>
+<li><b>Vietor:</b> tráva sa kýva (±6°, nárazy v škvrnách ~3 m), stromy pomaly (±1,5°). Motion blur s tým počíta.</li></ul>
+<p><b>Ešte otvorené:</b> na úplnom konci (snímka 174) je skutočná odbočka vpravo asi o 5 m ďalej ako CG odbočka. Plate tam končí rozdrobeným okrajom do štrku a CG odbočka začína kúsok vedľa. Ak to bude rušiť v pohybe, CG odbočku posuniem.</p>`,
+   imgs: [{src: "17_v11_0001.jpg", cap: "Snímka 1"}, {src: "17_v11_0040.jpg", cap: "Snímka 40"}, {src: "17_v11_0090.jpg", cap: "Snímka 90"},
+          {src: "17_v11_0120.jpg", cap: "Snímka 120"}, {src: "17_v11_0150.jpg", cap: "Snímka 150"}, {src: "17_v11_0174.jpg", cap: "Snímka 174"},
+          {src: "17_v10_vs_v11_0150.jpg", cap: "Snímka 150: hore v10, dole v11 (odbočky)"}, {src: "17_v10_vs_v11_0174.jpg", cap: "Snímka 174: hore v10, dole v11"}]},
   {step: "Krok 5 · Stills v10", when: "27. 11. 2026",
    title: "Nové napojenie plate a CG pri ceste + motion blur",
    html: `<p>Podľa Maťových poznámok (sivý pás za bielou čiarou, rozmazaný štrk na konci, tvrdá čiara medzi plate a CG):</p>
