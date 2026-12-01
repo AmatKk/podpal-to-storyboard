@@ -4,10 +4,20 @@ window.VFX_STEPS = [
   {name: "2 · 3D track kamery", state: "done"},
   {name: "3 · Maska cesty", state: "done"},
   {name: "4 · CG prostredie", state: "done"},
-  {name: "5 · Stills na schválenie", state: "now"},
-  {name: "6 · Render + kompozit"},
+  {name: "5 · Stills na schválenie", state: "done"},
+  {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Krok 6 · Render + kompozit", when: "1. 12. 2026",
+   title: "Celý záber: 174 snímok, render zo školského PC + kompozit s plate",
+   html: `<p>Prvá kompletná verzia celého záberu (7,3 s) v nastaveniach schválených stills v11.</p>
+<ul><li><b>Render:</b> CG sa rendroval na školskom PC z jedného zabaleného .blend súboru. Všetky textúry a modely sú v ňom, dym sa načítava z VDB cache uloženej vedľa súboru. Jeden „Render Animation“ zapíše naraz hlavný CG pass aj EDGE pass (trsy trávy na krajnici). Cycles 64 spp, motion blur 0,3, priehľadné pozadie.</li>
+<li><b>Kompozit:</b> plate (cesta + auto) cez masku cesty, obloha z plate podľa solvnutej kamery, grade CG na plate z pevných snímok 1 · 40 · 120 · 174 (bez blikania), farebný posun krajnice a trsy cez šev.</li>
+<li><b>Oprava po ceste:</b> EDGE pass vyšiel zo školského PC ako 16-bit PNG a v prvom kompozite robil biele fľaky pri krajnici. Pass som previedol na 8-bit a kompozit spustil znova. V balíku na školský PC je to už opravené.</li></ul>
+<p>Kontrola: snímky 1, 40, 120 a 174 sa od schválených stills v11 líšia v priemere o 1–2 úrovne z 255, čo je šum renderu.</p>`,
+   video: {src: "18_comp_v11.mp4", poster: "18_comp_poster.jpg", cap: "Kompozit v11 · celý záber · 1920×816 · 23,976 fps"},
+   imgs: [{src: "18_comp_0001.jpg", cap: "Snímka 1"}, {src: "18_comp_0060.jpg", cap: "Snímka 60"},
+          {src: "18_comp_0120.jpg", cap: "Snímka 120"}, {src: "18_comp_0174.jpg", cap: "Snímka 174"}]},
   {step: "Krok 5 · Stills v11", when: "30. 11. 2026",
    title: "Bočné cesty bez ostrej hrany + vietor v tráve a stromoch",
    html: `<p>Podľa Maťovej poznámky (hrana pri bočných cestách je moc ostrá):</p>
