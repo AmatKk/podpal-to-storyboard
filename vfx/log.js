@@ -8,6 +8,17 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Krok 6 · Kompozit v12", when: "1. 12. 2026",
+   title: "Oprava masky na križovatke: auto a hlavná cesta vždy z plate",
+   html: `<p>Podľa Maťovej poznámky (screenshot 0:06: maska nesedí za autom, cez auto ide CG pás):</p>
+<ul><li><b>Príčina:</b> keď dron prelieta nad križovatkou (snímky ~150–174), pás bočnej cesty v matte renderi prekryl hlavnú cestu. Matte má na každý pixel len jeden kód, takže tam, kde bola bočná cesta, sa stratila hlavná cesta aj s autom a namiesto plate sa vložilo CG.</li>
+<li><b>Oprava:</b> nový matte render len s hlavnou cestou (<code>matte_main/</code>). Na celej ploche hlavnej cesty má prednosť, takže auto aj asfalt za ním sú vždy z plate.</li>
+<li><b>Hnedý pás cez križovatku:</b> farebný posun krajnice (CG štrk → farba štrku z plate) sa omylom aplikoval aj na CG asfalt bočných ciest. Teraz bočné cesty vynecháva, takže ich asfalt sa zlaďuje s asfaltom plate.</li></ul>
+<p>Snímky 1–145 sú bez zmeny. Zmena je len na konci záberu.</p>
+<p><b>Ešte otvorené:</b> na pravom okraji križovatky (snímky ~160–170) je tenká červenkastá hrana a tmavá čiara CG obrubníka. Skutočná odbočka vpravo je asi o 5 m ďalej ako CG odbočka.</p>`,
+   video: {src: "19_comp_v12.mp4", poster: "19_comp_poster.jpg", cap: "Kompozit v12 · celý záber · 1920×816 · 23,976 fps"},
+   imgs: [{src: "19_v11_vs_v12.jpg", cap: "Snímky 167 a 171: vľavo v11, vpravo v12"},
+          {src: "19_comp_0160.jpg", cap: "Snímka 160"}, {src: "19_comp_0167.jpg", cap: "Snímka 167"}, {src: "19_comp_0174.jpg", cap: "Snímka 174"}]},
   {step: "Krok 6 · Render + kompozit", when: "1. 12. 2026",
    title: "Celý záber: 174 snímok, render zo školského PC + kompozit s plate",
    html: `<p>Prvá kompletná verzia celého záberu (7,3 s) v nastaveniach schválených stills v11.</p>
