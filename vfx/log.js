@@ -8,6 +8,15 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Krok 6 · Kompozit v13", when: "22. 12. 2026",
+   title: "Celý záber v13: 174 snímok, nový render a nový kompozit",
+   html: `<p>Kompletný záber (7,3 s) s prestavaným okolím.</p>
+<ul><li><b>Render:</b> Cycles, 40 vzoriek + denoise, CG v 70 % rozlíšení. Plate je komprimovaný a mäkký, viac detailu by v ňom nebolo vidno.</li>
+<li><b>Kompozit:</b> cesta, auto a asi 2 m trávy pri ceste sú z plate, zvyšok je CG. Farba trávy je oproti stills menej oranžová.</li>
+<li><b>Kontrola:</b> jas medzi snímkami neskáče viac než v pôvodnom plate.</li></ul>
+<p><b>Ešte otvorené:</b> vzdialený koniec cesty pri horizonte sa mierne láme tam, kde plate prechádza do CG cesty.</p>`,
+   video: {src: "21_comp_v13.mp4", poster: "21_comp_poster.jpg", cap: "Kompozit v13 · celý záber · 1920×816 · 23,976 fps"},
+   imgs: [{src: "21_comp_0001.jpg", cap: "Snímka 1"}, {src: "21_comp_0095.jpg", cap: "Snímka 95"}, {src: "21_comp_0125.jpg", cap: "Snímka 125"}, {src: "21_comp_0174.jpg", cap: "Snímka 174"}]},
   {step: "Krok 6 · v13 stills", when: "22. 12. 2026",
    title: "Prestavba na fotorealizmus: súvislá lúka, reálna krajnica, nový lineárny kompozit",
    html: `<p>Na každom obrázku: hore pôvodný plate, v strede v12, dole nová v13. Stills sú z testovacieho renderu v polovičnom rozlíšení. Celý záber sa práve renderuje.</p>
