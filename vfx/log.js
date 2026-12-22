@@ -8,6 +8,14 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Krok 6 · v13 stills", when: "22. 12. 2026",
+   title: "Prestavba na fotorealizmus: súvislá lúka, reálna krajnica, nový lineárny kompozit",
+   html: `<p>Na každom obrázku: hore pôvodný plate, v strede v12, dole nová v13. Stills sú z testovacieho renderu v polovičnom rozlíšení. Celý záber sa práve renderuje.</p>
+<ul><li><b>Krajnica a križovatka:</b> z trackovanej kamery vzniklo ortofoto reálnej cesty. Podľa neho sa v zábere necháva skutočná tráva pri ceste a skutočné ústia odbočiek, CG začína až za nimi.</li>
+<li><b>Lúka:</b> namiesto samostatných trsov súvislý porast suchej trávy, kríky a podrast pod stromami.</li>
+<li><b>Farba a svetlo:</b> CG sa rendruje do lineárneho EXR. Jas a kontrast sú kalibrované na reálne pole v plate, opar ide podľa vzdialenosti.</li>
+<li><b>Ostrosť:</b> CG malo na jemných detailoch skoro 2× viac kresby než plate, teraz je zhodné.</li></ul>`,
+   imgs: [{src: "20_v13_0001.jpg", cap: "Snímka 1: plate / v12 / v13"}, {src: "20_v13_0060.jpg", cap: "Snímka 60: plate / v12 / v13"}, {src: "20_v13_0165.jpg", cap: "Snímka 165: plate / v12 / v13"}]},
   {step: "Krok 6 · Kompozit v12", when: "1. 12. 2026",
    title: "Oprava masky na križovatke: auto a hlavná cesta vždy z plate",
    html: `<p>Podľa Maťovej poznámky (screenshot 0:06: maska nesedí za autom, cez auto ide CG pás):</p>
