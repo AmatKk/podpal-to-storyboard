@@ -8,6 +8,12 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Breakdown · stills", when: "23. 12. 2026",
+   title: "VFX breakdown: vrstvy na zastavenej snímke 88",
+   html: `<p>Podľa predlohy Drive – The Pretenders, spolu asi 5,3 s: finálny záber sa zastaví, lišta odkryje pôvodný plate, zhora napadajú sivé modely, potom textúry, svetlo, kompozit a finálny záber beží ďalej.</p>
+<ul><li>Cesta a auto sú vo všetkých krokoch z reálneho záberu.</li>
+<li>Sivé vrstvy sú z testu v polovičnom rozlíšení. Pád modelov v plnej kvalite čaká na render.</li></ul>`,
+   imgs: [{src: "22_bd_1_original.jpg", cap: "1 · Pôvodný plate"}, {src: "22_bd_2_pad.jpg", cap: "2 · Modely padajú zhora"}, {src: "22_bd_3_clay.jpg", cap: "3 · Sivé modely na mieste"}, {src: "22_bd_4_textury.jpg", cap: "4 · Textúry bez svetla"}, {src: "22_bd_5_svetlo.jpg", cap: "5 · Svetlo a obloha"}, {src: "22_bd_6_final.jpg", cap: "6 · Kompozit"}]},
   {step: "Krok 6 · Kompozit v13", when: "22. 12. 2026",
    title: "Celý záber v13: 174 snímok, nový render a nový kompozit",
    html: `<p>Kompletný záber (7,3 s) s prestavaným okolím.</p>
