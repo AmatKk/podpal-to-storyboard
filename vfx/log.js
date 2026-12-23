@@ -8,6 +8,12 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Magisterský projekt · pozadie", when: "23. 12. 2026",
+   title: "Pozadie za titulok Magisterský projekt: nádvorie UNITY",
+   html: `<p>Vizualizácia z technického ridera v novom zábere s fontánou vľavo, vpravo je miesto na text. Rozsvietia sa prvé mobily, pridávajú sa svetelné hadice, na soche sa objaví projekcia a nakoniec svieti celé nádvorie.</p>
+<ul><li>Svetlá sú vyrendrované ako samostatné vrstvy, farby a časovanie sa dajú meniť bez nového renderu.</li></ul>`,
+   video: {src: "25_mgr_unity_v2.mp4", poster: "25_mgr_poster.jpg", cap: "Pozadie bez textu · 8 s · 1920×1080 · 25 fps · bez zvuku"},
+   imgs: [{src: "25_mgr_1_prvy.jpg", cap: "Prvé mobily a prvá hadica"}, {src: "25_mgr_2_pridavaju.jpg", cap: "Pridávajú sa ďalší"}, {src: "25_mgr_3_plna.jpg", cap: "Plná show"}]},
   {step: "Making Of · pozadie", when: "23. 12. 2026",
    title: "Pozadie za titulok Making Of s ohňostrojom z portfólia",
    html: `<p>Rovnaký princíp ako doterajšie Making Of pozadia: šesť kurzorov po dlaždiciach mení drôtený model na hotový obraz. Tentoraz je pod nimi živý ohňostroj nad hlavným stageom z portfólia, nie statický obrázok.</p>
