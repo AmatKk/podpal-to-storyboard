@@ -8,6 +8,13 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Making Of · pozadie", when: "23. 12. 2026",
+   title: "Pozadie za titulok Making Of s ohňostrojom z portfólia",
+   html: `<p>Rovnaký princíp ako doterajšie Making Of pozadia: šesť kurzorov po dlaždiciach mení drôtený model na hotový obraz. Tentoraz je pod nimi živý ohňostroj nad hlavným stageom z portfólia, nie statický obrázok.</p>
+<ul><li>Dráhy komét a výbuchov sú z rovnakej simulácie ako na webe.</li>
+<li>Pribudli titulky Vzduch a Oheň zarovnané doprava, PNG s priehľadným pozadím.</li></ul>`,
+   video: {src: "24_makingof_ohnostroj_v1.mp4", poster: "24_mo_poster.jpg", cap: "Making Of s titulkom · 8 s · 1920×1080 · 25 fps · bez zvuku"},
+   imgs: [{src: "24_mo_1_dlazdice.jpg", cap: "Dlaždice nad drôteným modelom"}, {src: "24_mo_2_vejare.jpg", cap: "Vejáre zo strechy stageu"}, {src: "24_mo_3_finale.jpg", cap: "Hotový obraz, finále"}, {src: "24_mo_4_titulky.jpg", cap: "Titulky Vzduch a Oheň"}]},
   {step: "Breakdown v1", when: "23. 12. 2026",
    title: "VFX breakdown: od finálu k originálu a späť za 5,3 s",
    html: `<p>Podľa predlohy Drive – The Pretenders. Finálny záber sa zastaví, lišta odkryje pôvodný plate, od cesty sa rozrastie terén a zhora napadajú sivé modely. Potom prídu textúry, svetlo s oblohou, kompozit a finálny záber beží ďalej.</p>
