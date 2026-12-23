@@ -8,6 +8,13 @@ window.VFX_STEPS = [
   {name: "6 · Render + kompozit", state: "now"},
 ];
 window.VFX_LOG = [
+  {step: "Breakdown v1", when: "23. 12. 2026",
+   title: "VFX breakdown: od finálu k originálu a späť za 5,3 s",
+   html: `<p>Podľa predlohy Drive – The Pretenders. Finálny záber sa zastaví, lišta odkryje pôvodný plate, od cesty sa rozrastie terén a zhora napadajú sivé modely. Potom prídu textúry, svetlo s oblohou, kompozit a finálny záber beží ďalej.</p>
+<ul><li>Zhora padá 1 173 modelov a asi 80-tisíc rastlín, vo vlne zľava doprava.</li>
+<li>Cesta a auto sú vo všetkých krokoch z reálneho záberu.</li></ul>`,
+   video: {src: "23_breakdown_v1.mp4", poster: "23_bd_poster.jpg", cap: "Breakdown v1 · 5,3 s · 1920×816 · 23,976 fps · bez zvuku"},
+   imgs: [{src: "23_bd_1_lista.jpg", cap: "Lišta odkrýva pôvodný plate"}, {src: "23_bd_2_teren.jpg", cap: "Terén sa rozrastá od cesty"}, {src: "23_bd_3_pad.jpg", cap: "Modely padajú zhora"}, {src: "23_bd_4_clay.jpg", cap: "Všetky sivé modely na mieste"}, {src: "23_bd_5_textury.jpg", cap: "Textúry bez svetla"}, {src: "23_bd_6_svetlo.jpg", cap: "Svetlo a obloha"}]},
   {step: "Breakdown · stills", when: "23. 12. 2026",
    title: "VFX breakdown: vrstvy na zastavenej snímke 88",
    html: `<p>Podľa predlohy Drive – The Pretenders, spolu asi 5,3 s: finálny záber sa zastaví, lišta odkryje pôvodný plate, zhora napadajú sivé modely, potom textúry, svetlo, kompozit a finálny záber beží ďalej.</p>
